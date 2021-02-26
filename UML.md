@@ -7,4 +7,4 @@ It is split into three sections, Model, View/UI, and Controller.
 The sections are colour coded; UI=Brown-orange, Controller=Teal, Model=Yellow.
 
 ***
-![ProjectPart2UML](https://user-images.githubusercontent.com/68571255/109340265-069d6200-7826-11eb-9eb6-e5609880ebff.jpg)
+![ProjectPart2UML](https://user-images.githubusercontent.com/68571255/109363693-64dc3c00-784a-11eb-995f-c7e03199cad3.png)
