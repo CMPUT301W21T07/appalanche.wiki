@@ -19,7 +19,9 @@ Welcome to the appalanche wiki!
 
 **February 25, 2021 @ 6:10pm (MST)**
 * Reviewed completed work with our TA to receive feedback.
-* Team voted on story points and risk level for each story in the back log
+* Team voted on story points and risk level for each story in the backlog
 * Discussed the finishing touches of project part 2 for submission
 
-
+**March 9, 2021 @ 5:00pm (MST)**
+* Assigned everyone one story and moved them to in progress
+* Added android app and firebase to project repository
