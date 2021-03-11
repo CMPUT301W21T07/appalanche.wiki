@@ -1,4 +1,4 @@
-[Click here for most recent UML](https://app.diagrams.net/#G1EA_PoWwLl2ERoVWGJOs9ewyp-9kug3At)
+[Click here for most recent UML](https://drive.google.com/file/d/1EA_PoWwLl2ERoVWGJOs9ewyp-9kug3At/view?usp=sharing)
 
 Official UML for the `appalanche` application. 
 
