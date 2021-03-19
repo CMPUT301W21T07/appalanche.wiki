@@ -38,3 +38,9 @@ Welcome to the appalanche wiki!
 **March18, 2021 @ 6:00pm (MST)**
 * met with our TA to discuss work done so far and check in with him
 * afterwards the team met and checked in on work in progress, and made a plan for who was doing what for the rest of the night and the next day
+
+# External Libraries Used
+
+* [ZXing Android library](https://github.com/journeyapps/zxing-android-embedded)
+
+* [Gson Library](https://github.com/google/gson)
