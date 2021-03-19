@@ -24,6 +24,13 @@ Welcome to the appalanche wiki!
 
 **March 9, 2021 @ 5:00pm (MST)**
 * Assigned everyone one story and moved them to in progress
-* Added android app and firebase to project repository
+* Added android app and Firebase to project repository
 * Project stories 98, 101, 102, 103, 109, 113 set to be done by next meeting
 * Next meeting set for March 11, 2021 after labs.
+
+**March 11, 2021 @6:15pm (MST)**
+* Reviewed progress on user stories and discussed tasks for the weekend
+
+**March 15, 2021 @ 9:30am (MST)**
+* Checked-in to assess weekend progress on project
+* Discussed the plan for the rest of the week leading up-to the deadline
