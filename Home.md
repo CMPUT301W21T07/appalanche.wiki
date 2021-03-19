@@ -34,3 +34,7 @@ Welcome to the appalanche wiki!
 **March 15, 2021 @ 9:30am (MST)**
 * Checked-in to assess weekend progress on project
 * Discussed the plan for the rest of the week leading up-to the deadline
+
+**March18, 2021 @ 6:00pm (MST)**
+* met with our TA to discuss work done so far and check in with him
+* afterwards the team met and checked in on work in progress, and made a plan for who was doing what for the rest of the night and the next day
