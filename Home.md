@@ -35,9 +35,14 @@ Welcome to the appalanche wiki!
 * Checked-in to assess weekend progress on project
 * Discussed the plan for the rest of the week leading up-to the deadline
 
-**March18, 2021 @ 6:00pm (MST)**
-* met with our TA to discuss work done so far and check in with him
-* afterwards the team met and checked in on work in progress, and made a plan for who was doing what for the rest of the night and the next day
+**March 18, 2021 @ 6:00pm (MST)**
+* Met with our TA to discuss work done so far and check in with him
+* Afterwards the team met and checked in on work in progress, and made a plan for who was doing what for the rest of the night and the next day
+
+**March 25, 2021 @ 5:45pm (MST)**
+* Demoed our Part 3 work to our TA and discuss what everyone did
+* We then met after to plan what we can do for Part 4 and to debrief for Part 3
+* We determined that we needed to wrap up the product backlog for Part 3 by Monday for our meeting at 6 pm to divide up the rest of the backlog for Part 4.
 
 # External Libraries Used
 
