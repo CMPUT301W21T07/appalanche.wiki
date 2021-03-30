@@ -44,6 +44,14 @@ Welcome to the appalanche wiki!
 * We then met after to plan what we can do for Part 4 and to debrief for Part 3
 * We determined that we needed to wrap up the product backlog for Part 3 by Monday for our meeting at 6 pm to divide up the rest of the backlog for Part 4.
 
+**March 29, 2021 @ 6:00pm (MST)**
+* Each member discussed what they worked on since the previous meeting
+* We divided the work for part 4; assignments are as follows:
+    * Hang, Michael - User Profile
+    * Helen, Théo - Searching
+    * Nadeen, Aryan - Location
+* We planned to meet on Friday for a quick 10-minute checkup on our progress.
+
 # External Libraries Used
 
 * [ZXing Android library](https://github.com/journeyapps/zxing-android-embedded)
