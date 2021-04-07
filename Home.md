@@ -52,7 +52,7 @@ Welcome to the appalanche wiki!
     * Nadeen, Aryan - Location
 * We planned to meet on Tuesday for a quick checkup on our progress.
 
-**April 6, 2021 @ 6:00pm (MST)**
+**April 6, 2021 @ 5:30pm (MST)**
 * Each member discussed what they worked on since the previous meeting
 * We planned to meet on Wednesday, April 7 for a quick checkup on our progress.
 
