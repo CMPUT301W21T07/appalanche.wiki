@@ -50,7 +50,11 @@ Welcome to the appalanche wiki!
     * Hang, Michael - User Profile
     * Helen, Théo - Searching
     * Nadeen, Aryan - Location
-* We planned to meet on Friday for a quick 10-minute checkup on our progress.
+* We planned to meet on Tuesday for a quick checkup on our progress.
+
+**April 6, 2021 @ 6:00pm (MST)**
+* Each member discussed what they worked on since the previous meeting
+* We planned to meet on Wednesday, April 7 for a quick checkup on our progress.
 
 # External Libraries Used
 
