@@ -6,8 +6,8 @@ Welcome to the appalanche wiki!
 * discussed approach to project and how we were to separate the work for project part 2.
 
 * The work was divided amongst the team as follows:
-    UML: Hang, Aaron (dropped class), Theo (moved to UML to help Hang)
-    UI Design: Nadeen, Helen, Theo (started on UI, moved to UML)
+    UML: Hang, Aaron (dropped class), Théo (moved to UML to help Hang)
+    UI Design: Nadeen, Helen, Théo (started on UI, moved to UML)
     Backlog: Michael, Aryan
 
 **February 22, 2021 @ 7:30pm (MST)**
