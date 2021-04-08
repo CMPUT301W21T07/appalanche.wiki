@@ -61,3 +61,9 @@ Welcome to the appalanche wiki!
 * [ZXing Android library](https://github.com/journeyapps/zxing-android-embedded)
 
 * [Gson Library](https://github.com/google/gson)
+
+# References
+
+* [Setting up GoogleMaps](https://developers.google.com/maps/documentation/android-sdk/start)
+
+* [To get current location](https://javapapers.com/android/get-current-location-in-android/)
