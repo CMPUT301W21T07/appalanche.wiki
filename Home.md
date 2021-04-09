@@ -56,6 +56,14 @@ Welcome to the appalanche wiki!
 * Each member discussed what they worked on since the previous meeting
 * We planned to meet on Wednesday, April 7 for a quick checkup on our progress.
 
+**April 7, 2021 @ 5:30pm (MST)**
+* Each member discussed what they worked on since the previous meeting
+* We planned to meet on Wednesday, April 8 for a quick checkup on our progress.
+
+**April 8, 2021 @ 5:30pm (MST)**
+* Each member discussed what they worked on since the previous meeting
+* Discussed the final pieces of the project that had to be done before the deadline
+
 # External Libraries Used
 
 * [ZXing Android library](https://github.com/journeyapps/zxing-android-embedded)
